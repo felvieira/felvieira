@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="202" viewBox="0 0 470 202" font-family="Arial, sans-serif" fill="#f5fffc">
+<rect x="1" y="1" width="468" height="190" rx="20" fill="#091618" stroke="#214042"/>
+<g stroke="#80cdff" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path transform="translate(28 22)" d="M2 4h28v24H2ZM2 23l9-9 7 7 5-5 7 7M22 10h1"/><path d="M416 47l21-21m-18 0h18v18"/></g>
+<text x="77" y="45" fill="#80cdff" font-family="monospace" font-size="16" letter-spacing="2">DESIGN</text>
+<text x="28" y="99" font-size="36" font-weight="bold">ShotForge</text>
+<text x="29" y="137" font-size="24" fill="#c3d7d7">Capturas, banners e mockups<tspan x="29" dy="30">para lojas de aplicativos.</tspan></text>
+</svg>

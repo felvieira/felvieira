@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" font-family="Arial, sans-serif" fill="#f5fffc">
+<rect x="1" y="1" width="958" height="304" rx="20" fill="#091618" stroke="#214042"/>
+<defs>
+<linearGradient id="mint"><stop stop-color="#78fcca"/><stop offset="1" stop-color="#66caff"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#15c797" stop-opacity=".28"/><stop offset="1" stop-color="#14847c" stop-opacity="0"/></radialGradient>
+<style>@media (prefers-reduced-motion:no-preference){.orbit{animation:spin 12s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(35deg) scale(.84,1.12)}}}</style>
+</defs>
+<circle cx="775" cy="153" r="250" fill="url(#glow)"/>
+<g transform="translate(772 153) rotate(-32) scale(1 .75)" fill="none" stroke="url(#mint)" stroke-width="1.15" opacity=".78">
+<g class="orbit">
+<ellipse rx="127" ry="54" transform="rotate(0) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(5) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(10) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(15) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(20) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(25) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(30) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(35) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(40) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(45) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(50) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(55) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(60) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(65) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(70) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(75) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(80) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(85) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(90) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(95) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(100) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(105) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(110) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(115) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(120) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(125) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(130) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(135) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(140) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(145) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(150) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(155) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(160) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(165) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(170) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(175) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(180) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(185) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(190) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(195) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(200) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(205) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(210) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(215) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(220) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(225) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(230) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(235) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(240) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(245) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(250) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(255) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(260) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(265) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(270) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(275) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(280) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(285) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(290) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(295) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(300) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(305) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(310) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(315) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(320) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(325) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(330) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(335) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(340) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(345) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(350) translate(27 0)" />
+<ellipse rx="127" ry="54" transform="rotate(355) translate(27 0)" />
+</g></g>
+<path d="M750 138l-16 15 16 15m44-30 16 15-16 15m-15-38-14 46" stroke="#bbffed" stroke-width="5" stroke-linecap="round" fill="none"/>
+<text x="48" y="65" font-size="19" font-family="monospace" letter-spacing="3" fill="#7cf8cc">@felvieira</text>
+<text x="43" y="157" font-size="86" font-weight="bold" letter-spacing="-4">Felipe <tspan fill="url(#mint)">Vieira</tspan></text>
+<text x="47" y="216" font-size="32" font-weight="bold">Senior Frontend Engineer</text>
+<text x="48" y="257" font-size="25" fill="#bdd4d2">Frontend Tech Lead · AI Engineer</text>
+</svg>
