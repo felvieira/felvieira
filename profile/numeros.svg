@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="148" viewBox="0 0 960 148" fill="#f3ffff" font-family="Arial,sans-serif">
+<rect x="1" y="1" width="958" height="146" rx="16" fill="#081719" stroke="#234547"/>
+<style>@media (prefers-reduced-motion:no-preference){.pulse{animation:pulse 2s infinite alternate}@keyframes pulse{to{opacity:.3}}}</style>
+<g fill="none" stroke="#76faca" stroke-linecap="round" stroke-width="4">
+<circle class="pulse" cx="69" cy="74" r="35"/><path d="M69 51v24l17 10M507 95v10h68V95"/>
+<path class="pulse" d="M541 39v48m-18-18 18 18 18-18"/></g>
+<path stroke="#244649" d="M465 27v94"/>
+<g font-weight="bold" font-size="47"><text x="135" y="70">16+ anos</text><text x="601" y="70">1,1 milhão+</text></g>
+<g font-size="23" fill="#a3d6ce"><text x="137" y="108">de experiência</text><text x="603" y="108">de instalações</text></g>
+</svg>

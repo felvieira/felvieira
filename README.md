@@ -8,11 +8,11 @@
   <a href="https://youtube.com/@felvieira.dev"><img src="https://img.shields.io/badge/YouTube-Assistir-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
-## 01 · Sobre mim
+## <img src="profile/sobre.svg" width="100%" alt="01 · Sobre mim">
 
-Há mais de **16 anos** construo interfaces e lidero equipes de frontend. Trabalhei com atendimento digital no **PagBank e PagSeguro**, IA generativa na **C&A** e plataformas internas na **Lojas Renner**.
+<img src="profile/numeros.svg" width="100%" alt="Mais de 16 anos de experiência e mais de 1,1 milhão de instalações de produtos próprios">
 
-Meus produtos já passaram de **1,1 milhão de instalações**. Aqui compartilho alguns deles e as ferramentas que crio para facilitar o trabalho de outros desenvolvedores.
+Construo interfaces e lidero equipes de frontend. Trabalhei com atendimento digital no **PagBank e PagSeguro**, IA generativa na **C&A** e plataformas internas na **Lojas Renner**.
 
 <details>
 <summary><b>Experiência profissional</b></summary>
@@ -24,7 +24,7 @@ Meus produtos já passaram de **1,1 milhão de instalações**. Aqui compartilho
 
 </details>
 
-## 02 · Produtos em destaque
+## <img src="profile/produtos.svg" width="100%" alt="02 · Produtos em destaque">
 
 <p align="center">
 <a href="https://gingaide.com.br/"><img width="390" src="profile/ginga.svg" alt="Ginga IDE — IDE gratuita com agentes para escrever e revisar código."></a>
@@ -78,9 +78,9 @@ Meus produtos já passaram de **1,1 milhão de instalações**. Aqui compartilho
 
 </details>
 
-## 03 · Tecnologias e código aberto
+## <img src="profile/tecnologias.svg" width="100%" alt="03 · Tecnologias e código aberto">
 
-**React · Next.js · TypeScript · JavaScript · Node.js**
+<img src="profile/stack.svg" width="100%" alt="React, Next.js, TypeScript, JavaScript, Node.js, HTML5, CSS, Supabase, Git, GitHub">
 
 Trabalho com arquitetura frontend, performance, acessibilidade e testes automatizados. Também desenvolvo agentes e integro IA generativa a produtos SaaS.
 
@@ -99,11 +99,11 @@ Trabalho com arquitetura frontend, performance, acessibilidade e testes automati
 
 </details>
 
-## 04 · Atividade no GitHub
+## <img src="profile/atividade.svg" width="100%" alt="04 · Atividade no GitHub">
 
-<a href="https://github.com/felvieira?tab=repositories"><img src="profile/github.svg" width="100%" alt="9.983 contribuições no total, agrupadas por semana, de 14/12/2025 a 17/12/2026. 235 repositórios públicos."></a>
+<a href="https://github.com/felvieira?tab=repositories"><img src="profile/github.svg" width="100%" alt="9.983 contribuições no total, agrupadas por dia, de 14/12/2025 a 17/12/2026. 235 repositórios públicos."></a>
 
-## 05 · Contato e consultoria
+## <img src="profile/contato.svg" width="100%" alt="05 · Contato e consultoria">
 
 [Portfólio](https://felvieira.github.io/) · [Site pessoal](https://www.felvieira.com.br/) · [Consultoria e projetos](https://www.felvieira.dev/) · [Todos os links](https://links.felvieira.com.br/@felvieira.dev) · [Blog](https://felvieira.github.io/blog/) · [Blog WordPress](https://blog.felvieira.com.br/) · [CV](https://cv.felvieira.com.br) · [GitFut](https://gitfut.com/felvieira)
 
@@ -124,3 +124,5 @@ Trabalho com arquitetura frontend, performance, acessibilidade e testes automati
 </details>
 
 <img src="https://vbr.nathanchung.dev/badge?page_id=felvieira-profile&text=VISITAS&style=for-the-badge&lcolor=16352c&color=0b5b4a" alt="Contador de visitas ao perfil" />
+
+<img src="profile/footer.svg" width="100%" alt="">
